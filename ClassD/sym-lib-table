@@ -1,0 +1,5 @@
+(sym_lib_table
+	(version 7)
+	(lib (name "ClassD-rescue") (type "Legacy") (uri "${KIPRJMOD}/ClassD-rescue.lib") (options "") (descr ""))
+	(lib (name "LoudMouth-ClassD") (type "Legacy") (uri "${KIPRJMOD}/lib/LoudMouth-ClassD.lib") (options "") (descr ""))
+)
